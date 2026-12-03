@@ -1,0 +1,28 @@
+test_blank_extraction_failure_still_saves_pdf (test_decrypt_pdf.CliTests.test_blank_extraction_failure_still_saves_pdf) ... ok
+test_blank_pdf_has_no_markdown_output (test_decrypt_pdf.CliTests.test_blank_pdf_has_no_markdown_output) ... ok
+test_bom_comments_and_malformed_lines (test_decrypt_pdf.CliTests.test_bom_comments_and_malformed_lines) ... ok
+test_corrupt_pdf_does_not_stop_other_files (test_decrypt_pdf.CliTests.test_corrupt_pdf_does_not_stop_other_files) ... ok
+test_default_password_file_beside_script_not_working_directory (test_decrypt_pdf.CliTests.test_default_password_file_beside_script_not_working_directory) ... ok
+test_duplicate_prefix_is_configuration_error (test_decrypt_pdf.CliTests.test_duplicate_prefix_is_configuration_error) ... ok
+test_empty_directory_success (test_decrypt_pdf.CliTests.test_empty_directory_success) ... ok
+test_existing_markdown_does_not_block_pdf_output (test_decrypt_pdf.CliTests.test_existing_markdown_does_not_block_pdf_output) ... ok
+test_existing_outputs_preserved (test_decrypt_pdf.CliTests.test_existing_outputs_preserved) ... ok
+test_invalid_cli_combination (test_decrypt_pdf.CliTests.test_invalid_cli_combination) ... ok
+test_invalid_directory (test_decrypt_pdf.CliTests.test_invalid_directory) ... ok
+test_missing_file_fails_protected_only (test_decrypt_pdf.CliTests.test_missing_file_fails_protected_only) ... ok
+test_pdf_only_plain_is_skipped (test_decrypt_pdf.CliTests.test_pdf_only_plain_is_skipped) ... ok
+test_plain_markdown_without_password_file (test_decrypt_pdf.CliTests.test_plain_markdown_without_password_file) ... ok
+test_protected_longest_case_insensitive_prefix_preserves_password (test_decrypt_pdf.CliTests.test_protected_longest_case_insensitive_prefix_preserves_password) ... ok
+test_recursion_uppercase_extension_and_generated_files_ignored (test_decrypt_pdf.CliTests.test_recursion_uppercase_extension_and_generated_files_ignored) ... ok
+test_rerun_does_not_process_generated_pdf (test_decrypt_pdf.CliTests.test_rerun_does_not_process_generated_pdf) ... ok
+test_save_pdf_and_markdown_and_original_preserved (test_decrypt_pdf.CliTests.test_save_pdf_and_markdown_and_original_preserved) ... ok
+test_wrong_missing_and_unmatched_passwords_continue (test_decrypt_pdf.CliTests.test_wrong_missing_and_unmatched_passwords_continue) ... ok
+test_markdown_race_does_not_overwrite (test_decrypt_pdf.OutputSafetyTests.test_markdown_race_does_not_overwrite) ... ok
+test_output_directory_is_preserved (test_decrypt_pdf.OutputSafetyTests.test_output_directory_is_preserved) ... ok
+test_partial_write_failure_removes_only_new_output (test_decrypt_pdf.OutputSafetyTests.test_partial_write_failure_removes_only_new_output) ... ok
+test_pdf_race_does_not_overwrite (test_decrypt_pdf.OutputSafetyTests.test_pdf_race_does_not_overwrite) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 30.804s
+
+OK

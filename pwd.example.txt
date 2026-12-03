@@ -1,0 +1,6 @@
+# Copy this file to pwd.txt beside decrypt-pdf.py and replace these examples.
+# The longest filename prefix wins. Prefix matching ignores case.
+# Everything after the first = is the password, including spaces and #.
+BANK=example-password
+BANK_CREDIT=another-example-password
+SCB=replace-me
